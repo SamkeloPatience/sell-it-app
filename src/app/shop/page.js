@@ -1,8 +1,9 @@
 
-export default function Subject(){
+
+export default function ShopPage (){
     return(
         <main>
-            <h1>Remember this is the Subject page</h1>
+            <h1>This is a shop Page</h1>
             <a href="/">Go to Home page</a>
         </main>
     );

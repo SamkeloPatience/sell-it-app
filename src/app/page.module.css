@@ -1,0 +1,7 @@
+.firstSection{
+
+    background-image: url('../../public/assets/images/sale-image.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+}

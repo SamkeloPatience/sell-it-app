@@ -3,6 +3,30 @@
     color: white;
 }
 .links {
-    color: white ;
+    color: red ;
+
+}
+.Header{
+    font-size: 12px;
+}
+.footerColumnHeader{
+    padding : 30px 0px 30px 0px; 
+
+}
+.footerLinkItems{
+    text-align: center;
+    list-style: none;
+}
+.footerLinkItem{
+    text-decoration: none !important;
+    display: block;
+
+}
+.footerImage{
+    margin: 50px 0px 50px 0px;
+}
+.footerLinks{
+    text-decoration: none;
+    
 
 }
