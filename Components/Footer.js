@@ -46,8 +46,10 @@ export default function Footer(){
 
             </div>
        
-            <div className= {`bg-light ${styles.coypright}`}></div>
-            <h6 className= {`text-center text-dark`}>Coypright @ sellit-2023</h6>
+            <div className= {`bg-light ${styles.coypright}`}>
+            <h6 className= {`text-center text-dark`}>Coypright @ sell-it-2023</h6>
+            </div>
+            
            </footer>
         </main>
 
