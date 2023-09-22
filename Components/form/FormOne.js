@@ -1,5 +1,5 @@
 import React from "react";
-import styles from '@styles/FormOne.module.css'
+import styles from '@styles/Footer.module.css'
 
 export default function FormOne() {
     function handleSubmit(){
@@ -23,7 +23,7 @@ export default function FormOne() {
 
                 </div>
                 <div className= {`form-group ${styles.formGroup}`}>
-                    <input type="submit" className= {`form-control btn btn-primary ${styles.formGroup}`} value= 'Submit'/>
+                    <input type="submit" className= {`form-control btn btn-primary ${styles.formGroup}`} value= 'Submit' required/>
 
                 </div>
 

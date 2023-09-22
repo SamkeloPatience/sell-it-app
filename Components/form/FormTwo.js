@@ -2,7 +2,12 @@ import React from "react";
 import styles from '@styles/FormTwo.module.css'
 
 export default function FormTwo() {
+    function handleSubmit(){
+        alert('Submit clicked') ; 
+    }
+
     return(
+
         <main>
             <form onSubmit={handleSubmit} role = "form">
                 <h3 className= {`text-center`}>Place Order</h3>
