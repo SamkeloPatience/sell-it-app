@@ -29,7 +29,7 @@ export default function Home() {
 
   }
   return (
-    <main className={`${styles.parent} ${styles.corner}`}>
+    <main className={`${styles.parent}`}>
       <div className= {`${styles.firstSection} justify-content-center `}>
         <h4 className= {` text-center  text-danger justify-content-center  ${styles.firstSectionText}`}>Welcome to sell it app</h4>
       </div>
@@ -59,25 +59,10 @@ export default function Home() {
             </div>
             <div className='col-sm-4 col-md-4 col-lg-4'></div>
            </div>
-          
+           <ThoughtsForm/>
           </div>
         
-
-          <div className= 'row '>
-            <div className=' col-sm-6 col-md-6 col-lg-6'>
-               <button className= {`${styles.sectionButton} btn btn-primary `} onClick={() => handleFormShown(FormOne)}>show form 1</button>
-              
-            </div>
-            <div className=' col-sm-6 col-md-6 col-lg-6 '>
-              <button  className= {`${styles.sectionButton} btn btn-secondary `} onClick={() => handleFormShown(FormOne)}>show form 2</button>
-            </div>
-          </div>
-          <div className= {`forms`}>
-            {
-              showForm ? <FormOne/> : <FormTwo/>
-            }
-
-          </div>
+        
         </div>
       </div>
       

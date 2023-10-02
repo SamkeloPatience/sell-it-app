@@ -1,4 +1,5 @@
-
+"use client " ;
+import styles from "@styles/ThoughtForm.module.css" ; 
 
 
 export default function ThoughtsForm() {
@@ -14,10 +15,23 @@ export default function ThoughtsForm() {
             <form role = "form" onSubmit={handleSubmit}>
                 <fieldset >
                     <legend>Tell us </legend>
-                    <div className= {`form-group ${sytles.formGroup}`}>
+                    <div className= {`form-group ${styles.formGroup}`}>
                         <input type="text" className={`form-control ${styles.formControl}`} name="name" placeholder="Full Name" required />
 
                     </div>
+                    <div className={`form-group ${styles.formGroup}`}>
+                <input type="email" className= {`form-control`} name="email" placeholder="Enter email address"required ></input>
+
+                </div>
+                <div className={`form-group ${styles.formGroup}`}>
+                <input type="text" className= {`form-control`} name="Your thought " placeholder="Enter your thought" required ></input>
+
+                </div>
+                <div className= {`form-group ${styles.formGroup}`}>
+                    <input type="submit" className= {`form-control btn btn-primary ${styles.formGroup}`} value= 'Submit' required/>
+
+                </div>
+
 
                 </fieldset>
 
