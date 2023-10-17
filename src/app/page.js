@@ -2,10 +2,7 @@
 import Image from 'next/image'
 import styles from './page.module.css'
 import styles2 from './globals.css';
-import Navbar from '../../components/Navbar';
 import { useState } from 'react';
-import FormOne from '@components/form/FormOne';
-import FormTwo from '@components/form/FormTwo';
 import ThoughtsForm from '@components/form/Thoughts';
 
 
